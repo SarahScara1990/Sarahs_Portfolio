@@ -1,0 +1,8 @@
+body {
+      background-color: #1e1e1e; /* Dark gray background */
+      color: white;              /* White text for readability */
+    }
+    .highlight {
+      background-color: rgb(255, 220, 100);
+      color: black;
+    }
