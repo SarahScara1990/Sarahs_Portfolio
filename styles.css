@@ -4,3 +4,7 @@
       right: 200;
       width: 300px;
 }
+
+.transparent-bg-hack {
+      mix-blend-mode: multiply;
+}
